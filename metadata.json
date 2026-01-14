@@ -1,0 +1,5 @@
+{
+  "name": "Gap Hamsoyo App",
+  "description": "Financial tracking app for gatherings, optimized for iOS PWA and Vercel hosting.",
+  "requestFramePermissions": []
+}
